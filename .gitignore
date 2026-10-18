@@ -8,6 +8,5 @@ models/*.onnx
 models/*.download
 server.log
 
-buildathon/
 frontend/node_modules/
 
